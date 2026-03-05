@@ -1,0 +1,8 @@
+{
+  "name": "zenstudio-store",
+  "version": "1.0.0",
+  "description": "ZenStudio e-commerce store with Stripe payments",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
